@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="dem11.gif" width="700">
+</p>
+
 # 💬 Sentiment Analysis (AI + Data Science)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
