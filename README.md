@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="dem11.gif" width="700">
+  <img src="guts.gif" width="700">
 </p>
 
 # 💬 Sentiment Analysis (AI + Data Science)
